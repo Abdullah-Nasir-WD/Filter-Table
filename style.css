@@ -1,0 +1,74 @@
+ body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #444;
+      margin-bottom: 20px;
+    }
+
+    /* --- Search Box Styling --- */
+    #myInput {
+      width: 100%;
+      max-width: 400px;
+      display: block;
+      margin: 0 auto 20px auto;
+      padding: 10px 15px;
+      border: 2px solid #007bff;
+      border-radius: 8px;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    #myInput:focus {
+      outline: none;
+      border-color: #0056b3;
+      box-shadow: 0 0 5px #007bff80;
+    }
+
+    /* --- Table Styling --- */
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      max-width: 800px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px #0000001a;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 15px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #007BFF;
+      color: #ffffff;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    /* --- Responsive Design --- */
+    @media (max-width: 600px) {
+      table, th, td {
+        font-size: 14px;
+        padding: 10px;
+      }
+
+      #myInput {
+        width: 90%;
+        font-size: 14px;
+      }
+    }
